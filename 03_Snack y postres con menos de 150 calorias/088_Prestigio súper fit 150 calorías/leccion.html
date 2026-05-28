@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prestigio súper fit 150 calorías. - Snack y postres con menos de 150 calorias</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:#f5f5f0;color:#1a1a1a;line-height:1.65}
+
+/* Top bar */
+.topbar{background:#fff;border-bottom:3px solid #7c5cfc;padding:10px 20px;
+         display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:99;
+         box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.back{background:#7c5cfc;color:#fff;padding:6px 14px;border-radius:6px;
+       text-decoration:none;font-size:13px;white-space:nowrap;font-weight:600}
+.back:hover{background:#6b4de0}
+.topbar-title{font-size:13px;color:#555;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.prog-wrap{background:#e0e0e0;height:4px;width:100px;border-radius:2px;flex-shrink:0}
+.prog-fill{background:#7c5cfc;height:4px;width:69%;border-radius:2px}
+.prog-txt{color:#888;font-size:11px;white-space:nowrap}
+
+/* Layout */
+.sidebar{position:fixed;top:47px;left:0;width:260px;height:calc(100vh - 47px);
+          background:#fff;border-right:1px solid #e0e0e0;overflow-y:auto;padding:16px 0}
+.sidebar-title{font-size:11px;font-weight:700;color:#7c5cfc;text-transform:uppercase;
+                letter-spacing:1px;padding:0 16px 10px}
+.sidebar a{display:block;padding:9px 16px;color:#333;text-decoration:none;font-size:13px;
+            border-left:3px solid transparent;transition:all .15s}
+.sidebar a:hover{background:#f0ecff;color:#7c5cfc;border-left-color:#7c5cfc}
+.sidebar a.active{background:#f0ecff;color:#7c5cfc;border-left-color:#7c5cfc;font-weight:600}
+.sidebar .lesson-num{color:#bbb;font-size:11px;margin-right:6px}
+
+.main{margin-left:260px;padding:28px 32px;max-width:900px}
+.les-title{font-size:24px;font-weight:700;color:#1a1a1a;margin-bottom:4px}
+.les-meta{color:#888;font-size:12px;margin-bottom:24px}
+.srclink{background:#f8f8f8;border:1px solid #e0e0e0;border-radius:6px;
+          padding:7px 12px;font-size:11px;color:#888;margin-bottom:22px;word-break:break-all}
+.srclink a{color:#7c5cfc}
+
+/* Video thumbnail */
+.video-section{background:#fff;border:1px solid #e0e0e0;border-radius:10px;
+                padding:20px;margin-bottom:20px;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.yt-thumb-link{display:block;text-decoration:none;margin-bottom:12px}
+.yt-thumb-wrap{position:relative;width:100%;border-radius:10px;overflow:hidden;
+                background:#000;aspect-ratio:16/9;cursor:pointer}
+.yt-thumb-img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .2s}
+.yt-thumb-link:hover .yt-thumb-img{opacity:.85}
+.yt-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.yt-play-btn{width:64px;height:64px;background:rgba(255,0,0,.9);border-radius:50%;
+              display:flex;align-items:center;justify-content:center;
+              color:#fff;font-size:24px;padding-left:4px;
+              box-shadow:0 4px 16px rgba(0,0,0,.4);transition:transform .2s}
+.yt-thumb-link:hover .yt-play-btn{transform:scale(1.1)}
+.yt-dur{position:absolute;bottom:8px;right:8px;background:rgba(0,0,0,.8);
+         color:#fff;font-size:12px;font-weight:700;padding:3px 7px;border-radius:4px}
+.cover-img{width:100%;border-radius:8px;max-height:500px;object-fit:contain;background:#f0f0f0}
+
+/* Sections */
+.section{background:#fff;border:1px solid #e0e0e0;border-radius:10px;
+          padding:20px;margin-bottom:20px;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.slabel{font-size:10px;font-weight:700;letter-spacing:2px;color:#7c5cfc;
+         text-transform:uppercase;margin-bottom:14px}
+
+/* Resources */
+.res-item{display:flex;align-items:center;justify-content:space-between;
+           padding:10px 14px;background:#f8f8ff;border:1px solid #e0d8ff;
+           border-radius:8px;margin-bottom:8px;gap:10px}
+.res-link{display:flex;align-items:center;gap:8px;text-decoration:none;color:#1a1a1a;
+           font-size:14px;font-weight:500;flex:1}
+.res-link:hover{color:#7c5cfc}
+.res-icon{font-size:18px}
+.res-ext{color:#7c5cfc;font-size:12px;text-decoration:none;white-space:nowrap}
+.res-ext:hover{text-decoration:underline}
+
+/* Description */
+.desc-content{font-size:14px;color:#333;line-height:1.7}
+.desc-content p{margin-bottom:10px}
+.desc-content h3{font-size:16px;font-weight:700;margin-bottom:8px;color:#1a1a1a}
+.desc-content li{margin-left:20px;margin-bottom:4px}
+.desc-content strong{font-weight:700}
+.desc-content em{font-style:italic}
+
+@media(max-width:700px){
+  .sidebar{display:none}
+  .main{margin-left:0;padding:16px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a class="back" href="../../index.html">&#8592; Inicio</a>
+  <span class="topbar-title">Snack y postres con menos de 150 calorias &mdash; Prestigio súper fit 150 calorías.</span>
+  <div class="prog-wrap"><div class="prog-fill"></div></div>
+  <span class="prog-txt">88/127</span>
+</div>
+
+<div class="sidebar">
+  <div class="sidebar-title">Snack y postres con menos de 150 calorias</div>
+  <a href="../001_Pechuga arrebozada fit 139 calorías, 20grs prote/leccion.html" class=""><span class="lesson-num">1.</span>Pechuga arrebozada fit 139 calorías, 20grs prote</a>
+<a href="../002_Pitas ultra Fit con solo 32 calorías por unidad/leccion.html" class=""><span class="lesson-num">2.</span>Pitas ultra Fit con solo 32 calorías por unidad.</a>
+<a href="../003_Champiñones rellenos sabor🍕150cal y 19grs prote/leccion.html" class=""><span class="lesson-num">3.</span>Champiñones rellenos sabor🍕150cal y 19grs prote</a>
+<a href="../004_Burger de atún 126cal y 20grs prote/leccion.html" class=""><span class="lesson-num">4.</span>Burger de atún 126cal y 20grs prote</a>
+<a href="../005_Snack con sabor a big Mac 150cal y 150prote/leccion.html" class=""><span class="lesson-num">5.</span>Snack con sabor a big Mac 150cal y 150prote</a>
+<a href="../006_Snack salado_ zapallo asado con salsa verde protei/leccion.html" class=""><span class="lesson-num">6.</span>Snack salado: zapallo asado con salsa verde protei</a>
+<a href="../007_Snack salado, Bocaditos de pollo 150cal_25grs prot/leccion.html" class=""><span class="lesson-num">7.</span>Snack salado, Bocaditos de pollo 150cal/25grs prot</a>
+<a href="../008_Papitas ultra crujientes sin aceite 150cal_10 prot/leccion.html" class=""><span class="lesson-num">8.</span>Papitas ultra crujientes sin aceite 150cal/10 prot</a>
+<a href="../009_Snack salado de pollo 150 cal y 26 grs de prote/leccion.html" class=""><span class="lesson-num">9.</span>Snack salado de pollo 150 cal y 26 grs de prote</a>
+<a href="../010_Croquetas de coliflor 35 calorías/leccion.html" class=""><span class="lesson-num">10.</span>Croquetas de coliflor 35 calorías</a>
+<a href="../011_Brochetas de pollo 150 cal y 21grs de prote/leccion.html" class=""><span class="lesson-num">11.</span>Brochetas de pollo 150 cal y 21grs de prote</a>
+<a href="../012_Nachos proteicos de pollo 150cal/leccion.html" class=""><span class="lesson-num">12.</span>Nachos proteicos de pollo 150cal</a>
+<a href="../013_Snack con papitas fritas y aderezo 150cal y 13prot/leccion.html" class=""><span class="lesson-num">13.</span>Snack con papitas fritas y aderezo 150cal y 13prot</a>
+<a href="../014_Snack de pepino 🥒 alto en proteina/leccion.html" class=""><span class="lesson-num">14.</span>Snack de pepino 🥒 alto en proteina</a>
+<a href="../015_Tortilla de coliflor 95cal cada unidad/leccion.html" class=""><span class="lesson-num">15.</span>Tortilla de coliflor 95cal cada unidad</a>
+<a href="../016_Empanada proteica de pollo, 140cal 1 unidad/leccion.html" class=""><span class="lesson-num">16.</span>Empanada proteica de pollo, 140cal 1 unidad.</a>
+<a href="../017_Ensalada ColesLaw Fit/leccion.html" class=""><span class="lesson-num">17.</span>Ensalada ColesLaw Fit</a>
+<a href="../018_Mini quiches en aros de cebolla, 140calorias/leccion.html" class=""><span class="lesson-num">18.</span>Mini quiches en aros de cebolla, 140calorias</a>
+<a href="../019_Rollitos de jamón 150cal y 18grs de proteina/leccion.html" class=""><span class="lesson-num">19.</span>Rollitos de jamón 150cal y 18grs de proteina</a>
+<a href="../020_Snack salado plátano chips 150 cal/leccion.html" class=""><span class="lesson-num">20.</span>Snack salado plátano chips 150 cal</a>
+<a href="../021_Queso crema fit, todo tiene136 cal_ 22gr de prote/leccion.html" class=""><span class="lesson-num">21.</span>Queso crema fit, todo tiene136 cal/ 22gr de prote</a>
+<a href="../022_Pitas de papel de arroz con repollo y pollo 150cal/leccion.html" class=""><span class="lesson-num">22.</span>Pitas de papel de arroz con repollo y pollo 150cal</a>
+<a href="../023_Rollito fit 150 cal y 14grs de proteína/leccion.html" class=""><span class="lesson-num">23.</span>Rollito fit 150 cal y 14grs de proteína</a>
+<a href="../024_Mousse proteico 111 cal/leccion.html" class=""><span class="lesson-num">24.</span>Mousse proteico 111 cal</a>
+<a href="../025_Postre fit de manzana 🍎 150 cal/leccion.html" class=""><span class="lesson-num">25.</span>Postre fit de manzana 🍎 150 cal</a>
+<a href="../026_Leche asada fit 100 calorias/leccion.html" class=""><span class="lesson-num">26.</span>Leche asada fit 100 calorias</a>
+<a href="../027_Trufas fit altas en proteína 100 cal x 3 unidades/leccion.html" class=""><span class="lesson-num">27.</span>Trufas fit altas en proteína 100 cal x 3 unidades</a>
+<a href="../028_Selva Negro proteico 143 calorías/leccion.html" class=""><span class="lesson-num">28.</span>Selva Negro proteico 143 calorías</a>
+<a href="../029_Merengada fit 75 cal c_u/leccion.html" class=""><span class="lesson-num">29.</span>Merengada fit 75 cal c/u</a>
+<a href="../030_Postre de cacao Fit 84 cal/leccion.html" class=""><span class="lesson-num">30.</span>Postre de cacao Fit 84 cal</a>
+<a href="../031_Bavaroise fit 150 cal/leccion.html" class=""><span class="lesson-num">31.</span>Bavaroise fit 150 cal</a>
+<a href="../032_Snack súper saludable y completo/leccion.html" class=""><span class="lesson-num">32.</span>Snack súper saludable y completo</a>
+<a href="../033_Snack chocolate y arroz inflado 37cal/leccion.html" class=""><span class="lesson-num">33.</span>Snack chocolate y arroz inflado 37cal</a>
+<a href="../034_Snack completo 🫐 150cal/leccion.html" class=""><span class="lesson-num">34.</span>Snack completo 🫐 150cal</a>
+<a href="../035_Postre de café ☕️ con 150cal/leccion.html" class=""><span class="lesson-num">35.</span>Postre de café ☕️ con 150cal</a>
+<a href="../036_Flan de proteína 144cal/leccion.html" class=""><span class="lesson-num">36.</span>Flan de proteína 144cal</a>
+<a href="../037_Postre fit de manzana 🍎 150 cal/leccion.html" class=""><span class="lesson-num">37.</span>Postre fit de manzana 🍎 150 cal</a>
+<a href="../038_Pudding de manzana 🍎 144cal/leccion.html" class=""><span class="lesson-num">38.</span>Pudding de manzana 🍎 144cal</a>
+<a href="../039_Flan fit express con 138cal/leccion.html" class=""><span class="lesson-num">39.</span>Flan fit express con 138cal</a>
+<a href="../040_Not cheesecake de yogurt 127cal/leccion.html" class=""><span class="lesson-num">40.</span>Not cheesecake de yogurt 127cal</a>
+<a href="../041_Gomitas súper poderosas 120cal y 25grs de prote/leccion.html" class=""><span class="lesson-num">41.</span>Gomitas súper poderosas 120cal y 25grs de prote</a>
+<a href="../042_Natillas fit, deliciosa y con solo 100cal/leccion.html" class=""><span class="lesson-num">42.</span>Natillas fit, deliciosa y con solo 100cal</a>
+<a href="../043_Frutillas 🍓 con “crema” fit 150cal/leccion.html" class=""><span class="lesson-num">43.</span>Frutillas 🍓 con “crema” fit 150cal</a>
+<a href="../044_Mousse de mango 150cal/leccion.html" class=""><span class="lesson-num">44.</span>Mousse de mango 150cal</a>
+<a href="../045_Selva negra estilo fit 145cal/leccion.html" class=""><span class="lesson-num">45.</span>Selva negra estilo fit 145cal</a>
+<a href="../046_Cheessecake proteico de maracuya 122cal/leccion.html" class=""><span class="lesson-num">46.</span>Cheessecake proteico de maracuya 122cal</a>
+<a href="../047_Tiramisú Fit 150cal 15grs de prote/leccion.html" class=""><span class="lesson-num">47.</span>Tiramisú Fit 150cal 15grs de prote</a>
+<a href="../048_Snack con yogurt súper sencillo 150cal/leccion.html" class=""><span class="lesson-num">48.</span>Snack con yogurt súper sencillo 150cal</a>
+<a href="../049_Pastelito fit, 150 cal y 15 grs prote/leccion.html" class=""><span class="lesson-num">49.</span>Pastelito fit, 150 cal y 15 grs prote</a>
+<a href="../050_Pudding de vainilla 141 calorias/leccion.html" class=""><span class="lesson-num">50.</span>Pudding de vainilla 141 calorias</a>
+<a href="../051_Snack de gelatina 121 calorías/leccion.html" class=""><span class="lesson-num">51.</span>Snack de gelatina 121 calorías</a>
+<a href="../052_Helado y cono con solo 150 cal/leccion.html" class=""><span class="lesson-num">52.</span>Helado y cono con solo 150 cal</a>
+<a href="../053_Bizcocho fit 140 cal/leccion.html" class=""><span class="lesson-num">53.</span>Bizcocho fit 140 cal.</a>
+<a href="../054_Pastel fit de chocolate solo 150 cal por porción/leccion.html" class=""><span class="lesson-num">54.</span>Pastel fit de chocolate solo 150 cal por porción.</a>
+<a href="../055_Tres leches fit solo 135 calorías y 13grs de prote/leccion.html" class=""><span class="lesson-num">55.</span>Tres leches fit solo 135 calorías y 13grs de prote</a>
+<a href="../056_Pudding de chocolate fit 125 cal y 10grs de prote/leccion.html" class=""><span class="lesson-num">56.</span>Pudding de chocolate fit 125 cal y 10grs de prote</a>
+<a href="../057_Postrecito con 150 cal y 15grs de prote/leccion.html" class=""><span class="lesson-num">57.</span>Postrecito con 150 cal y 15grs de prote</a>
+<a href="../058_Pastel de zanahoria 116cal_ 10grs de prote/leccion.html" class=""><span class="lesson-num">58.</span>Pastel de zanahoria 116cal/ 10grs de prote</a>
+<a href="../059_Snack mil hojas de manzana 150 cal/leccion.html" class=""><span class="lesson-num">59.</span>Snack mil hojas de manzana 150 cal</a>
+<a href="../060_Pudding de manzana fit 150cal _ 10grs de Prote/leccion.html" class=""><span class="lesson-num">60.</span>Pudding de manzana fit 150cal / 10grs de Prote</a>
+<a href="../061_Helado de invierno fit 150 cal y 15grs de prote/leccion.html" class=""><span class="lesson-num">61.</span>Helado de invierno fit 150 cal y 15grs de prote</a>
+<a href="../062_Manjarate fit express 150 cal y 15grs de proteína/leccion.html" class=""><span class="lesson-num">62.</span>Manjarate fit express 150 cal y 15grs de proteína</a>
+<a href="../063_Crepes fit, solo 54 cal por unidad/leccion.html" class=""><span class="lesson-num">63.</span>Crepes fit, solo 54 cal por unidad.</a>
+<a href="../064_Postre pie de limón fit 140cal  y 17grs de prote/leccion.html" class=""><span class="lesson-num">64.</span>Postre pie de limón fit 140cal  y 17grs de prote</a>
+<a href="../065_Cake de zapallo🎃 150cal_12grs de prote/leccion.html" class=""><span class="lesson-num">65.</span>Cake de zapallo🎃 150cal/12grs de prote</a>
+<a href="../066_Chocotorta de zapallo y naranja 357cal_38grs prot/leccion.html" class=""><span class="lesson-num">66.</span>Chocotorta de zapallo y naranja 357cal/38grs prot</a>
+<a href="../067_Flan de calabaza🎃 150 cal y 19grs de prote/leccion.html" class=""><span class="lesson-num">67.</span>Flan de calabaza🎃 150 cal y 19grs de prote</a>
+<a href="../068_Torta de berries Super Fit 150cal y 17grs prote/leccion.html" class=""><span class="lesson-num">68.</span>Torta de berries Super Fit 150cal y 17grs prote</a>
+<a href="../069_Rollito fit de chocolate 112cal y 13grs de prote/leccion.html" class=""><span class="lesson-num">69.</span>Rollito fit de chocolate 112cal y 13grs de prote</a>
+<a href="../070_Leche asada de calabaza 150 cal y 18grs de prote/leccion.html" class=""><span class="lesson-num">70.</span>Leche asada de calabaza 150 cal y 18grs de prote</a>
+<a href="../071_Yogurt y zapallo snack rápido 135cal y 12grs prote/leccion.html" class=""><span class="lesson-num">71.</span>Yogurt y zapallo snack rápido 135cal y 12grs prote</a>
+<a href="../072_Tiramisú fit 150 cal y 17grs de proteína/leccion.html" class=""><span class="lesson-num">72.</span>Tiramisú fit 150 cal y 17grs de proteína</a>
+<a href="../073_Mousse express 135cal y 18grs prote/leccion.html" class=""><span class="lesson-num">73.</span>Mousse express 135cal y 18grs prote</a>
+<a href="../074_Cuadraditos sabor pie de limón 150cal y 17 prote/leccion.html" class=""><span class="lesson-num">74.</span>Cuadraditos sabor pie de limón 150cal y 17 prote</a>
+<a href="../075_Cake express con 150 cal y 11grs de proteína/leccion.html" class=""><span class="lesson-num">75.</span>Cake express con 150 cal y 11grs de proteína</a>
+<a href="../076_Torta fit de duraznos 150cal y 17grs prote/leccion.html" class=""><span class="lesson-num">76.</span>Torta fit de duraznos 150cal y 17grs prote</a>
+<a href="../077_Pastelitos tipo gansito fit 150 cal y 11prote/leccion.html" class=""><span class="lesson-num">77.</span>Pastelitos tipo gansito fit 150 cal y 11prote</a>
+<a href="../078_Batido sencillo solo 150cal y 18grs proteina/leccion.html" class=""><span class="lesson-num">78.</span>Batido sencillo solo 150cal y 18grs proteina</a>
+<a href="../079_Mini pancitos dulces 33calorias por unidad/leccion.html" class=""><span class="lesson-num">79.</span>Mini pancitos dulces 33calorias por unidad</a>
+<a href="../080_Snack sencillo con galleta oreo/leccion.html" class=""><span class="lesson-num">80.</span>Snack sencillo con galleta oreo</a>
+<a href="../081_Pastelitos sabor pie de limón 75cal y 7grs prote/leccion.html" class=""><span class="lesson-num">81.</span>Pastelitos sabor pie de limón 75cal y 7grs prote</a>
+<a href="../082_Cuadraditos tricolor 60cal y 8,6grs prote/leccion.html" class=""><span class="lesson-num">82.</span>Cuadraditos tricolor 60cal y 8,6grs prote</a>
+<a href="../083_Sustancia sabor pie de limón🍋 150cal y 17prote/leccion.html" class=""><span class="lesson-num">83.</span>Sustancia sabor pie de limón🍋 150cal y 17prote</a>
+<a href="../084_Salsa de chocolate sin azúcar 9cal por cda/leccion.html" class=""><span class="lesson-num">84.</span>Salsa de chocolate sin azúcar 9cal por cda.</a>
+<a href="../085_Roll dulce de naranja y crema 137cal y 13grs prote/leccion.html" class=""><span class="lesson-num">85.</span>Roll dulce de naranja y crema 137cal y 13grs prote</a>
+<a href="../086_Crepes de chocolate con solo 40cal y 5prote c_u/leccion.html" class=""><span class="lesson-num">86.</span>Crepes de chocolate con solo 40cal y 5prote c/u</a>
+<a href="../087_Carrot cake Fit 70cal y 5grs prote por rebanada/leccion.html" class=""><span class="lesson-num">87.</span>Carrot cake Fit 70cal y 5grs prote por rebanada</a>
+<a href="../088_Prestigio súper fit 150 calorías/leccion.html" class="active"><span class="lesson-num">88.</span>Prestigio súper fit 150 calorías.</a>
+<a href="../089_Cheesecake sabor caramelo y base de brownie 150cal/leccion.html" class=""><span class="lesson-num">89.</span>Cheesecake sabor caramelo y base de brownie 150cal</a>
+<a href="../090_Cupcakes con 50 calorías/leccion.html" class=""><span class="lesson-num">90.</span>Cupcakes con 50 calorías</a>
+<a href="../091_Profiteroles de avena y crema sabor caramelo 75cal/leccion.html" class=""><span class="lesson-num">91.</span>Profiteroles de avena y crema sabor caramelo 75cal</a>
+<a href="../092_Brownie Fit con manzana 150cal/leccion.html" class=""><span class="lesson-num">92.</span>Brownie Fit con manzana 150cal</a>
+<a href="../093_Cheseecake de maracuya y base de brownie 75cal/leccion.html" class=""><span class="lesson-num">93.</span>Cheseecake de maracuya y base de brownie 75cal</a>
+<a href="../094_Bizcocho de yogurt 150cal y 13grs prote/leccion.html" class=""><span class="lesson-num">94.</span>Bizcocho de yogurt 150cal y 13grs prote</a>
+<a href="../095_Mousse express de maracuya 150cal y 15grs prote/leccion.html" class=""><span class="lesson-num">95.</span>Mousse express de maracuya 150cal y 15grs prote</a>
+<a href="../096_Cheesecake sabor coco y bizcocho de cacao 350cal/leccion.html" class=""><span class="lesson-num">96.</span>Cheesecake sabor coco y bizcocho de cacao 350cal</a>
+<a href="../097_Zapallo asado, 26cal x 100grs de zapallo en crudo/leccion.html" class=""><span class="lesson-num">97.</span>Zapallo asado, 26cal x 100grs de zapallo en crudo</a>
+<a href="../098_Postre selva negra express 150cal y 20grs prote/leccion.html" class=""><span class="lesson-num">98.</span>Postre selva negra express 150cal y 20grs prote</a>
+<a href="../099_Quequitos de manzana 150 cal y 10grs prote/leccion.html" class=""><span class="lesson-num">99.</span>Quequitos de manzana 150 cal y 10grs prote</a>
+<a href="../100_🎅🏼Pan de pascua fit 150cal y 9grs de proteína/leccion.html" class=""><span class="lesson-num">100.</span>🎅🏼Pan de pascua fit 150cal y 9grs de proteína.</a>
+<a href="../101_Cinnamon roll con menos de 150cal cada uno/leccion.html" class=""><span class="lesson-num">101.</span>Cinnamon roll con menos de 150cal cada uno</a>
+<a href="../102_🎄Pastel de maracuya fit 135cal y 15grs prote/leccion.html" class=""><span class="lesson-num">102.</span>🎄Pastel de maracuya fit 135cal y 15grs prote</a>
+<a href="../103_🎄Corona navideña fit 150 cal y 25grs de prote/leccion.html" class=""><span class="lesson-num">103.</span>🎄Corona navideña fit 150 cal y 25grs de prote</a>
+<a href="../104_🎅🏼🎄Postre navideño con 135cal y 18grs de prote/leccion.html" class=""><span class="lesson-num">104.</span>🎅🏼🎄Postre navideño con 135cal y 18grs de prote</a>
+<a href="../105_Torta 3 chocolates de panqueques 150cal y 18prote/leccion.html" class=""><span class="lesson-num">105.</span>Torta 3 chocolates de panqueques 150cal y 18prote</a>
+<a href="../106_Tacitas de chocolate rellenas, 76 cal y 9grs prote/leccion.html" class=""><span class="lesson-num">106.</span>Tacitas de chocolate rellenas, 76 cal y 9grs prote</a>
+<a href="../107_Tarta not chocolate y mousse de frutos rojos 110ca/leccion.html" class=""><span class="lesson-num">107.</span>Tarta not chocolate y mousse de frutos rojos 110ca</a>
+<a href="../108_Batido sencillo y refrescante 150cal y 14grs prote/leccion.html" class=""><span class="lesson-num">108.</span>Batido sencillo y refrescante 150cal y 14grs prote</a>
+<a href="../109_Rollitos de manzana y canela 75cal y 5.5prote/leccion.html" class=""><span class="lesson-num">109.</span>Rollitos de manzana y canela 75cal y 5.5prote</a>
+<a href="../110_Torta fit con mermelada 150cal y 18grs de prote/leccion.html" class=""><span class="lesson-num">110.</span>Torta fit con mermelada 150cal y 18grs de prote</a>
+<a href="../111_Pastelito sabor pie de limón 150cal, 10grs prote/leccion.html" class=""><span class="lesson-num">111.</span>Pastelito sabor pie de limón 150cal, 10grs prote</a>
+<a href="../112_Pastel de berries y galletas 130cal y 15grs prote/leccion.html" class=""><span class="lesson-num">112.</span>Pastel de berries y galletas 130cal y 15grs prote</a>
+<a href="../113_Gelatina extra protein 150cal y 16grs prote/leccion.html" class=""><span class="lesson-num">113.</span>Gelatina extra protein 150cal y 16grs prote</a>
+<a href="../114_Barritas sabor franui 150cal y 13grs prote/leccion.html" class=""><span class="lesson-num">114.</span>Barritas sabor franui 150cal y 13grs prote</a>
+<a href="../115_Galletas de chocolate 22cal cada una/leccion.html" class=""><span class="lesson-num">115.</span>Galletas de chocolate 22cal cada una</a>
+<a href="../116_Pancitos súper esponjosos 150cal y 12grs prote/leccion.html" class=""><span class="lesson-num">116.</span>Pancitos súper esponjosos 150cal y 12grs prote</a>
+<a href="../117_🍑Tarta de duraznos fit, 150cal y 18grs proteína/leccion.html" class=""><span class="lesson-num">117.</span>🍑Tarta de duraznos fit, 150cal y 18grs proteína</a>
+<a href="../118_Pastelitos de naranja y chocolate 75cal y 9 prote/leccion.html" class=""><span class="lesson-num">118.</span>Pastelitos de naranja y chocolate 75cal y 9 prote</a>
+<a href="../119_Salchichas caseras 71cal, 12grs proteína/leccion.html" class=""><span class="lesson-num">119.</span>Salchichas caseras 71cal, 12grs proteína</a>
+<a href="../120_Pastelitos selva negra 150cal y 13grs de prote/leccion.html" class=""><span class="lesson-num">120.</span>Pastelitos selva negra 150cal y 13grs de prote</a>
+<a href="../121_Leche asada+ brownie 150cal y 16grs prote/leccion.html" class=""><span class="lesson-num">121.</span>Leche asada+ brownie 150cal y 16grs prote</a>
+<a href="../122_Alfajor fit 150 cal, 10prote/leccion.html" class=""><span class="lesson-num">122.</span>Alfajor fit 150 cal, 10prote</a>
+<a href="../123_🥥Cheesecake de coco 150cal y 16grs proteína/leccion.html" class=""><span class="lesson-num">123.</span>🥥Cheesecake de coco 150cal y 16grs proteína</a>
+<a href="../124_🎂torta Franui 150cal y 15grs proteína/leccion.html" class=""><span class="lesson-num">124.</span>🎂torta Franui 150cal y 15grs proteína</a>
+<a href="../125_🍓Sustancias rellenas con frutillas🍓80 calorías/leccion.html" class=""><span class="lesson-num">125.</span>🍓Sustancias rellenas con frutillas🍓80 calorías</a>
+<a href="../126_🍞Pan dulce 150 cal y 11grs proteína/leccion.html" class=""><span class="lesson-num">126.</span>🍞Pan dulce 150 cal y 11grs proteína.</a>
+<a href="../127_🍋Turamisu Fit 150 cal y 15grs de proteína/leccion.html" class=""><span class="lesson-num">127.</span>🍋Turamisu Fit 150 cal y 15grs de proteína</a>
+
+</div>
+
+<div class="main">
+  <div class="les-title">Prestigio súper fit 150 calorías.</div>
+  <div class="les-meta">Leccion 88 de 127 &bull; Snack y postres con menos de 150 calorias</div>
+  <div class="srclink">URL original: <a href="https://www.skool.com/comunidad-1350-vip-1335/classroom/408aa0e4?md=3d2dc8313a8546bc95b1044cd3b49a84" target="_blank">https://www.skool.com/comunidad-1350-vip-1335/classroom/408aa0e4?md=3d2dc8313a8546bc95b1044cd3b49a84</a></div>
+
+  
+<div class="video-section">
+  <div class="slabel">&#9654; Video &mdash; clic para abrir en YouTube</div>
+  <a href="https://www.youtube.com/watch?v=5pTUBU4IhwA" target="_blank" class="yt-thumb-link">
+    <div class="yt-thumb-wrap">
+      <img src="https://i.ytimg.com/vi/5pTUBU4IhwA/hq2.jpg" class="yt-thumb-img" onerror="this.style.opacity=0">
+      <div class="yt-overlay">
+        <div class="yt-play-btn">&#9654;</div>
+      </div>
+      <div class="yt-dur">1:04</div>
+    </div>
+  </a>
+  <div class="video-meta">
+    <a href="https://www.youtube.com/watch?v=5pTUBU4IhwA" target="_blank" class="yt-link">&#9654;&nbsp; Abrir en YouTube</a>
+    <span class="yt-url">https://www.youtube.com/watch?v=5pTUBU4IhwA</span>
+  </div>
+</div>
+  
+  
+</div>
+
+</body>
+</html>

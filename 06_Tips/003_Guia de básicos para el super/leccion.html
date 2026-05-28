@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia de básicos para el super - Tips</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:#f5f5f0;color:#1a1a1a;line-height:1.65}
+
+/* Top bar */
+.topbar{background:#fff;border-bottom:3px solid #7c5cfc;padding:10px 20px;
+         display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:99;
+         box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.back{background:#7c5cfc;color:#fff;padding:6px 14px;border-radius:6px;
+       text-decoration:none;font-size:13px;white-space:nowrap;font-weight:600}
+.back:hover{background:#6b4de0}
+.topbar-title{font-size:13px;color:#555;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.prog-wrap{background:#e0e0e0;height:4px;width:100px;border-radius:2px;flex-shrink:0}
+.prog-fill{background:#7c5cfc;height:4px;width:25%;border-radius:2px}
+.prog-txt{color:#888;font-size:11px;white-space:nowrap}
+
+/* Layout */
+.sidebar{position:fixed;top:47px;left:0;width:260px;height:calc(100vh - 47px);
+          background:#fff;border-right:1px solid #e0e0e0;overflow-y:auto;padding:16px 0}
+.sidebar-title{font-size:11px;font-weight:700;color:#7c5cfc;text-transform:uppercase;
+                letter-spacing:1px;padding:0 16px 10px}
+.sidebar a{display:block;padding:9px 16px;color:#333;text-decoration:none;font-size:13px;
+            border-left:3px solid transparent;transition:all .15s}
+.sidebar a:hover{background:#f0ecff;color:#7c5cfc;border-left-color:#7c5cfc}
+.sidebar a.active{background:#f0ecff;color:#7c5cfc;border-left-color:#7c5cfc;font-weight:600}
+.sidebar .lesson-num{color:#bbb;font-size:11px;margin-right:6px}
+
+.main{margin-left:260px;padding:28px 32px;max-width:900px}
+.les-title{font-size:24px;font-weight:700;color:#1a1a1a;margin-bottom:4px}
+.les-meta{color:#888;font-size:12px;margin-bottom:24px}
+.srclink{background:#f8f8f8;border:1px solid #e0e0e0;border-radius:6px;
+          padding:7px 12px;font-size:11px;color:#888;margin-bottom:22px;word-break:break-all}
+.srclink a{color:#7c5cfc}
+
+/* Video thumbnail */
+.video-section{background:#fff;border:1px solid #e0e0e0;border-radius:10px;
+                padding:20px;margin-bottom:20px;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.yt-thumb-link{display:block;text-decoration:none;margin-bottom:12px}
+.yt-thumb-wrap{position:relative;width:100%;border-radius:10px;overflow:hidden;
+                background:#000;aspect-ratio:16/9;cursor:pointer}
+.yt-thumb-img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .2s}
+.yt-thumb-link:hover .yt-thumb-img{opacity:.85}
+.yt-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.yt-play-btn{width:64px;height:64px;background:rgba(255,0,0,.9);border-radius:50%;
+              display:flex;align-items:center;justify-content:center;
+              color:#fff;font-size:24px;padding-left:4px;
+              box-shadow:0 4px 16px rgba(0,0,0,.4);transition:transform .2s}
+.yt-thumb-link:hover .yt-play-btn{transform:scale(1.1)}
+.yt-dur{position:absolute;bottom:8px;right:8px;background:rgba(0,0,0,.8);
+         color:#fff;font-size:12px;font-weight:700;padding:3px 7px;border-radius:4px}
+.cover-img{width:100%;border-radius:8px;max-height:500px;object-fit:contain;background:#f0f0f0}
+
+/* Sections */
+.section{background:#fff;border:1px solid #e0e0e0;border-radius:10px;
+          padding:20px;margin-bottom:20px;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.slabel{font-size:10px;font-weight:700;letter-spacing:2px;color:#7c5cfc;
+         text-transform:uppercase;margin-bottom:14px}
+
+/* Resources */
+.res-item{display:flex;align-items:center;justify-content:space-between;
+           padding:10px 14px;background:#f8f8ff;border:1px solid #e0d8ff;
+           border-radius:8px;margin-bottom:8px;gap:10px}
+.res-link{display:flex;align-items:center;gap:8px;text-decoration:none;color:#1a1a1a;
+           font-size:14px;font-weight:500;flex:1}
+.res-link:hover{color:#7c5cfc}
+.res-icon{font-size:18px}
+.res-ext{color:#7c5cfc;font-size:12px;text-decoration:none;white-space:nowrap}
+.res-ext:hover{text-decoration:underline}
+
+/* Description */
+.desc-content{font-size:14px;color:#333;line-height:1.7}
+.desc-content p{margin-bottom:10px}
+.desc-content h3{font-size:16px;font-weight:700;margin-bottom:8px;color:#1a1a1a}
+.desc-content li{margin-left:20px;margin-bottom:4px}
+.desc-content strong{font-weight:700}
+.desc-content em{font-style:italic}
+
+@media(max-width:700px){
+  .sidebar{display:none}
+  .main{margin-left:0;padding:16px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a class="back" href="../../index.html">&#8592; Inicio</a>
+  <span class="topbar-title">Tips &mdash; Guia de básicos para el super</span>
+  <div class="prog-wrap"><div class="prog-fill"></div></div>
+  <span class="prog-txt">3/12</span>
+</div>
+
+<div class="sidebar">
+  <div class="sidebar-title">Tips</div>
+  <a href="../001_Cómo elegir un queso y ahorrar calorias/leccion.html" class=""><span class="lesson-num">1.</span>Cómo elegir un queso y ahorrar calorias</a>
+<a href="../002_Derribando mitos, si se puede comer pizza/leccion.html" class=""><span class="lesson-num">2.</span>Derribando mitos, si se puede comer pizza</a>
+<a href="../003_Guia de básicos para el super/leccion.html" class="active"><span class="lesson-num">3.</span>Guia de básicos para el super</a>
+<a href="../004_Pizza o arroz_/leccion.html" class=""><span class="lesson-num">4.</span>Pizza o arroz?</a>
+<a href="../005_Productos básicos 2/leccion.html" class=""><span class="lesson-num">5.</span>Productos básicos 2</a>
+<a href="../006_Cómo lucen 22ges de prote en diferentes alimentos/leccion.html" class=""><span class="lesson-num">6.</span>Cómo lucen 22ges de prote en diferentes alimentos</a>
+<a href="../007_Alimentos prohibidos__ Pizza en la cena_/leccion.html" class=""><span class="lesson-num">7.</span>Alimentos prohibidos?? Pizza en la cena?</a>
+<a href="../008_Pesar la proteína en crudo o cocido_/leccion.html" class=""><span class="lesson-num">8.</span>Pesar la proteína en crudo o cocido?</a>
+<a href="../009_Cuanta proteína tenemos que consumir en el día_/leccion.html" class=""><span class="lesson-num">9.</span>Cuanta proteína tenemos que consumir en el día?</a>
+<a href="../010_Pesar zapallo en crudo o cocido_/leccion.html" class=""><span class="lesson-num">10.</span>Pesar zapallo en crudo o cocido?</a>
+<a href="../011_Cómo lucen 100cal en diferentes alimentos/leccion.html" class=""><span class="lesson-num">11.</span>Cómo lucen 100cal en diferentes alimentos</a>
+<a href="../012_Registrar alimentos crudos o cocidos_/leccion.html" class=""><span class="lesson-num">12.</span>Registrar alimentos crudos o cocidos?</a>
+
+</div>
+
+<div class="main">
+  <div class="les-title">Guia de básicos para el super</div>
+  <div class="les-meta">Leccion 3 de 12 &bull; Tips</div>
+  <div class="srclink">URL original: <a href="https://www.skool.com/comunidad-1350-vip-1335/classroom/d640d6d2?md=452e6b761f364872a38009da636e964e" target="_blank">https://www.skool.com/comunidad-1350-vip-1335/classroom/d640d6d2?md=452e6b761f364872a38009da636e964e</a></div>
+
+  
+<div class="video-section">
+  <div class="slabel">&#128247; Imagen</div>
+  <img src="https://assets.skool.com/f/5b706181db3c4c87abb676aad0807a52/90ff96a2dfc44b8496cd1c6549ade9fa195d438bb4674becb6d08ada4ee7f561-sm.jpg" class="cover-img" alt="Guia de básicos para el super">
+</div>
+  
+  
+</div>
+
+</body>
+</html>
